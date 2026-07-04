@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ContentCrew — an AI marketing team that runs your full content production pipeline from idea to published video." />
+  <title>ContentCrew · AI Marketing OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb--violet"></span>
+    <span class="orb orb--coral"></span>
+    <span class="orb orb--sky"></span>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__logo">CC</span>
+      <span>ContentCrew</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#demo">Demo</a>
+      <a href="#architecture">Architecture</a>
+    </nav>
+    <a href="#demo" class="btn btn--ghost nav__cta">Watch demo</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero__inner reveal">
+      <span class="pill">
+        <span class="pill__dot"></span>
+        AI marketing OS
+      </span>
+      <h1 class="hero__title">
+        Your <span class="grad-text">AI marketing team</span>,<br />
+        running the whole content pipeline.
+      </h1>
+      <p class="hero__sub">
+        ContentCrew is an AI marketing OS where a crew of five AI specialists takes an idea
+        from research to a published, multi-platform video — and you direct every step.
+      </p>
+      <div class="hero__cta">
+        <a href="#demo" class="btn btn--primary">▶ Watch the 3‑min demo</a>
+        <a href="#architecture" class="btn btn--ghost">See the architecture</a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num" data-count="5">0</span>
+          <span class="stat__label">AI personas</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="8">0</span>
+          <span class="stat__label">pipeline stages</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="6">0</span>
+          <span class="stat__label">direction mechanisms</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="5">0</span>
+          <span class="stat__label">platforms supported</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span></span> Scroll
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section" id="problem">
+    <div class="section__head reveal">
+      <span class="eyebrow">The problem</span>
+      <h2>Content is the growth engine. Production is the bottleneck.</h2>
+      <p class="section__lead">
+        Modern growth runs on a constant stream of high-quality, multi-platform content.
+        But producing it well requires an entire team — and most people doing it don't have one.
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__icon">🎯</div>
+        <h3>What we solve</h3>
+        <p>
+          Turning a single idea into a finished, platform-ready video takes a strategist,
+          scriptwriter, video producer, editor, SEO/publicist and community manager. ContentCrew
+          compresses that whole assembly line into one guided workflow.
+        </p>
+      </article>
+      <article class="card reveal" data-delay="1">
+        <div class="card__icon">👥</div>
+        <h3>Who it's for</h3>
+        <p>
+          Solo creators, startup founders, small-business marketers and lean agencies — anyone who
+          needs a content team's output without a content team's headcount or cost.
+        </p>
+      </article>
+      <article class="card reveal" data-delay="2">
+        <div class="card__icon">⚡</div>
+        <h3>Why this problem</h3>
+        <p>
+          Consistency and quality across TikTok, Reels, Shorts and more is unattainable alone.
+          We chose it because it's a real, daily pain with a clear wedge: keep the human as
+          creative director and let AI specialists do the heavy lifting — transparently.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section class="section" id="solution">
+    <div class="section__head reveal">
+      <span class="eyebrow">The solution</span>
+      <h2>A crew of AI specialists, an 8‑stage pipeline, you in the director's chair</h2>
+      <p class="section__lead">
+        Each piece of content flows through a real production pipeline. Every stage is owned by an
+        AI persona, grounded in the approved upstream work — and you steer it with six creative
+        mechanisms (approve, iterate, control, compare, instruct, take over).
+      </p>
+    </div>
+
+    <div class="pipeline reveal">
+      <div class="pipeline__step"><span>1</span>Ideación</div>
+      <div class="pipeline__step"><span>2</span>Brief</div>
+      <div class="pipeline__step"><span>3</span>Guion</div>
+      <div class="pipeline__step pipeline__step--accent"><span>4</span>Video</div>
+      <div class="pipeline__step pipeline__step--accent"><span>5</span>Edición</div>
+      <div class="pipeline__step"><span>6</span>SEO/GEO</div>
+      <div class="pipeline__step"><span>7</span>Publicación</div>
+      <div class="pipeline__step"><span>8</span>Comunidad</div>
+    </div>
+
+    <div class="crew">
+      <div class="crew__member reveal"><div class="crew__avatar a1">🧠</div><h4>Strategist</h4><p>Research, trends & brief</p></div>
+      <div class="crew__member reveal" data-delay="1"><div class="crew__avatar a2">✍️</div><h4>Creator</h4><p>Script, hooks & content</p></div>
+      <div class="crew__member reveal" data-delay="2"><div class="crew__avatar a3">🎬</div><h4>Producer</h4><p>Video generation</p></div>
+      <div class="crew__member reveal" data-delay="3"><div class="crew__avatar a4">✂️</div><h4>Editor</h4><p>Subtitles, clips, thumbnails</p></div>
+      <div class="crew__member reveal" data-delay="4"><div class="crew__avatar a5">📣</div><h4>Publicist</h4><p>SEO, scheduling & community</p></div>
+    </div>
+  </section>
+
+  <!-- Demo video -->
+  <section class="section" id="demo">
+    <div class="section__head reveal">
+      <span class="eyebrow">Demo video</span>
+      <h2>See ContentCrew working — in under 3 minutes</h2>
+      <p class="section__lead">
+        The walkthrough explains the problem, who it's for and why we built it, and shows the
+        working application end-to-end.
+      </p>
+    </div>
+
+    <div class="video reveal">
+      <div class="video__frame" id="videoFrame" data-embed="https://www.youtube.com/embed/GSqKCC2b7u8">
+        <button class="video__play" id="videoPlay" aria-label="Play demo video">
+          <span class="video__playicon">▶</span>
+          <span class="video__playlabel">Play demo · &lt; 3 min</span>
+        </button>
+      </div>
+      <p class="video__note">
+        Demo video link:
+        <a href="https://youtu.be/GSqKCC2b7u8" target="_blank" rel="noreferrer" class="link">
+          https://youtu.be/GSqKCC2b7u8
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Architecture -->
+  <section class="section" id="architecture">
+    <div class="section__head reveal">
+      <span class="eyebrow">Architecture</span>
+      <h2>How the app connects to its back-end components</h2>
+      <p class="section__lead">
+        A Next.js app on Vercel orchestrates AWS services. Aurora is the system of record; Bedrock,
+        S3, Transcribe and MediaConvert handle generation and media; Clerk handles auth.
+      </p>
+    </div>
+
+    <div class="arch reveal" id="arch">
+      <div class="arch__diagram">
+        <svg class="arch-svg" viewBox="0 0 1200 840" role="img"
+             aria-label="ContentCrew architecture: the browser talks to a Next.js backend on Vercel, which orchestrates Amazon Aurora PostgreSQL (primary database via the RDS Data API), Amazon Bedrock, Amazon S3, Transcribe and MediaConvert, plus Clerk auth and external social/research APIs.">
+          <defs>
+            <linearGradient id="gVercel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="rgba(255,255,255,0.12)" />
+              <stop offset="1" stop-color="rgba(255,255,255,0.03)" />
+            </linearGradient>
+            <linearGradient id="gAurora" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="rgba(56,189,248,0.28)" />
+              <stop offset="1" stop-color="rgba(139,92,246,0.18)" />
+            </linearGradient>
+            <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="7" result="b" />
+              <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="rgba(230,232,255,0.6)" />
+            </marker>
+          </defs>
+
+          <!-- ===== Zones ===== -->
+          <rect class="zone zone--aws" x="648" y="58" width="512" height="744" rx="22" />
+          <text class="zone-label zone-label--aws" x="672" y="86">☁ AWS Cloud · region</text>
+          <rect class="zone" x="36" y="120" width="592" height="700" rx="22" />
+          <text class="zone-label" x="60" y="148">Client · Edge · third‑party</text>
+
+          <!-- ===== Connectors (base lines with arrowheads) ===== -->
+          <!-- Browser <-> Vercel -->
+          <path class="link" d="M214 430 L348 430" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+          <!-- Clerk -> Vercel -->
+          <path class="link" d="M306 240 C 344 300, 384 322, 432 358" marker-end="url(#arrow)" />
+          <!-- Research -> Vercel -->
+          <path class="link" d="M292 654 C 332 566, 342 522, 354 482" marker-end="url(#arrow)" />
+          <!-- Publishing <-> Vercel -->
+          <path class="link" d="M430 690 C 444 604, 450 558, 460 508" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+          <!-- Vercel <-> Aurora (primary) -->
+          <path class="link link--db" d="M572 406 C 628 300, 658 222, 690 184" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+          <!-- Secrets -> Aurora -->
+          <path class="link" d="M986 166 L 952 166" marker-end="url(#arrow)" />
+          <!-- Vercel -> Bedrock -->
+          <path class="link" d="M572 432 C 622 402, 652 372, 690 366" marker-end="url(#arrow)" />
+          <!-- Vercel -> Media services -->
+          <path class="link" d="M572 460 C 624 492, 652 506, 690 512" marker-end="url(#arrow)" />
+          <!-- Vercel -> S3 -->
+          <path class="link" d="M572 486 C 604 612, 642 660, 690 666" marker-end="url(#arrow)" />
+          <!-- Bedrock -> S3 -->
+          <path class="link" d="M840 442 L 840 608" marker-end="url(#arrow)" />
+          <!-- Media -> S3 -->
+          <path class="link" d="M912 552 L 912 608" marker-end="url(#arrow)" />
+
+          <!-- ===== Animated flow overlays ===== -->
+          <path class="flow flow--violet" d="M214 430 L348 430" />
+          <path class="flow flow--amber"  d="M306 240 C 344 300, 384 322, 432 358" />
+          <path class="flow flow--lime"   d="M292 654 C 332 566, 342 522, 354 482" />
+          <path class="flow flow--lime"   d="M430 690 C 444 604, 450 558, 460 508" />
+          <path class="flow flow--sky flow--strong" d="M572 406 C 628 300, 658 222, 690 184" />
+          <path class="flow flow--amber"  d="M986 166 L 952 166" />
+          <path class="flow flow--violet" d="M572 432 C 622 402, 652 372, 690 366" />
+          <path class="flow flow--amber"  d="M572 460 C 624 492, 652 506, 690 512" />
+          <path class="flow flow--coral"  d="M572 486 C 604 612, 642 660, 690 666" />
+          <path class="flow flow--violet" d="M840 442 L 840 608" />
+          <path class="flow flow--amber"  d="M912 552 L 912 608" />
+
+          <!-- ===== Connection labels ===== -->
+          <text class="flow-label" x="281" y="416">HTTPS · React Query</text>
+          <text class="flow-label" x="372" y="300">auth / session</text>
+          <text class="flow-label" x="316" y="556">trends · keywords</text>
+          <text class="flow-label" x="486" y="600">publish · OAuth</text>
+          <text class="flow-label flow-label--db" x="612" y="276">SQL · RDS Data API</text>
+          <text class="flow-label" x="968" y="150">credentials</text>
+          <text class="flow-label" x="612" y="392">prompts</text>
+          <text class="flow-label" x="600" y="500">async media jobs</text>
+          <text class="flow-label" x="566" y="612">presign GET / PUT</text>
+          <text class="flow-label" x="848" y="532">renders output</text>
+          <text class="flow-label" x="920" y="586">read · write</text>
+
+          <!-- ===== Nodes ===== -->
+          <!-- Browser -->
+          <g class="node-g">
+            <rect class="box box--client" x="44" y="382" width="170" height="96" rx="14" />
+            <text class="node-title" x="129" y="424" text-anchor="middle">User · Browser</text>
+            <text class="node-sub"   x="129" y="446" text-anchor="middle">Next.js React UI</text>
+          </g>
+          <!-- Vercel hub -->
+          <g class="node-g">
+            <rect class="box box--vercel" x="350" y="356" width="222" height="150" rx="16" />
+            <text class="node-title" x="461" y="398" text-anchor="middle">▲ Vercel</text>
+            <text class="node-sub" x="461" y="420" text-anchor="middle">Next.js App Router</text>
+            <text class="node-sub" x="461" y="438" text-anchor="middle">RSC · API routes</text>
+            <text class="node-sub" x="461" y="456" text-anchor="middle">React Query · streaming</text>
+            <text class="node-sub node-sub--accent" x="461" y="482" text-anchor="middle">orchestration / backend</text>
+          </g>
+          <!-- Clerk -->
+          <g class="node-g">
+            <rect class="box box--auth" x="200" y="156" width="212" height="84" rx="14" />
+            <text class="node-title" x="306" y="194" text-anchor="middle">Clerk</text>
+            <text class="node-sub" x="306" y="216" text-anchor="middle">Auth · workspaces</text>
+          </g>
+          <!-- Research -->
+          <g class="node-g">
+            <rect class="box box--ext" x="82" y="622" width="210" height="92" rx="14" />
+            <text class="node-title" x="187" y="660" text-anchor="middle">Trends / Search APIs</text>
+            <text class="node-sub" x="187" y="682" text-anchor="middle">research tools</text>
+          </g>
+          <!-- Publishing -->
+          <g class="node-g">
+            <rect class="box box--ext" x="300" y="690" width="262" height="108" rx="14" />
+            <text class="node-title" x="431" y="728" text-anchor="middle">Social platforms</text>
+            <text class="node-sub" x="431" y="750" text-anchor="middle">YouTube Data API · TikTok</text>
+            <text class="node-sub" x="431" y="768" text-anchor="middle">Instagram · LinkedIn · X</text>
+          </g>
+          <!-- Aurora (primary DB) -->
+          <g class="node-g">
+            <rect class="box box--aurora" x="690" y="112" width="262" height="120" rx="16" filter="url(#glow)" />
+            <rect class="db-badge" x="772" y="100" width="98" height="22" rx="11" />
+            <text class="db-badge-text" x="821" y="115" text-anchor="middle">PRIMARY DB</text>
+            <text class="node-title node-title--db" x="821" y="150" text-anchor="middle">Amazon Aurora</text>
+            <text class="node-title node-title--db" x="821" y="172" text-anchor="middle">PostgreSQL</text>
+            <text class="node-sub" x="821" y="196" text-anchor="middle">RDS Data API · JSONB</text>
+            <text class="node-sub" x="821" y="214" text-anchor="middle">Serverless v2</text>
+          </g>
+          <!-- Secrets Manager -->
+          <g class="node-g">
+            <rect class="box box--svc" x="986" y="122" width="138" height="88" rx="14" />
+            <text class="node-title" x="1055" y="158" text-anchor="middle">Secrets</text>
+            <text class="node-title" x="1055" y="178" text-anchor="middle">Manager</text>
+            <text class="node-sub" x="1055" y="198" text-anchor="middle">DB credentials</text>
+          </g>
+          <!-- Bedrock -->
+          <g class="node-g">
+            <rect class="box box--bedrock" x="690" y="292" width="300" height="150" rx="16" />
+            <text class="node-title" x="840" y="332" text-anchor="middle">Amazon Bedrock</text>
+            <text class="node-sub" x="840" y="360" text-anchor="middle">Claude / Nova — text</text>
+            <text class="node-sub" x="840" y="382" text-anchor="middle">Nova Reel — video (async)</text>
+            <text class="node-sub" x="840" y="404" text-anchor="middle">Nova Canvas — images</text>
+          </g>
+          <!-- Media services -->
+          <g class="node-g">
+            <rect class="box box--svc" x="690" y="472" width="444" height="80" rx="14" />
+            <text class="node-title" x="912" y="506" text-anchor="middle">AWS Transcribe · Elemental MediaConvert</text>
+            <text class="node-sub" x="912" y="528" text-anchor="middle">subtitles · short clips (async jobs)</text>
+          </g>
+          <!-- S3 -->
+          <g class="node-g">
+            <rect class="box box--s3" x="690" y="610" width="444" height="108" rx="16" />
+            <text class="node-title" x="912" y="650" text-anchor="middle">Amazon S3</text>
+            <text class="node-sub" x="912" y="676" text-anchor="middle">generated videos · thumbnails · uploads</text>
+            <text class="node-sub" x="912" y="696" text-anchor="middle">served via presigned URLs</text>
+          </g>
+        </svg>
+      </div>
+
+      <p class="arch__legend">
+        <span><i class="lg lg--db"></i> Amazon Aurora — primary database / state</span>
+        <span><i class="lg lg--svc"></i> AWS AI & media services</span>
+        <span><i class="lg lg--auth"></i> Auth</span>
+        <span><i class="lg lg--ext"></i> External APIs</span>
+      </p>
+
+      <ol class="flowsteps reveal">
+        <li><span>1</span><p><strong>Browser → Vercel.</strong> The React UI calls Next.js API routes over HTTPS; React Query caches and streams responses. <strong>Clerk</strong> authenticates the session and scopes everything to a workspace.</p></li>
+        <li><span>2</span><p><strong>Vercel ↔ Aurora.</strong> The backend reads/writes all state through the <strong>RDS Data API</strong> — campaigns, pieces, the pipeline state machine and JSONB artifacts. <strong>Secrets Manager</strong> supplies the DB credentials.</p></li>
+        <li><span>3</span><p><strong>Vercel → Bedrock.</strong> Each stage sends grounded prompts to <strong>Claude/Nova</strong> (text), <strong>Nova Reel</strong> (video) and <strong>Nova Canvas</strong> (images). Long jobs are async: a job row is stored in Aurora.</p></li>
+        <li><span>4</span><p><strong>Bedrock / Transcribe / MediaConvert → S3.</strong> Rendered video, subtitles and clips land in <strong>Amazon S3</strong>. The client polls <code>/job-status</code>; on completion the artifact is updated in Aurora and a <strong>presigned S3 URL</strong> is returned.</p></li>
+        <li><span>5</span><p><strong>Vercel → external APIs.</strong> On publish, the backend pushes to <strong>YouTube/TikTok/Instagram/LinkedIn/X</strong> via OAuth and writes metrics back to Aurora; research tools pull live <strong>trends &amp; keywords</strong>.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__brand"><span class="nav__logo">CC</span> ContentCrew</div>
+    <p>Your AI marketing team — from idea to published video.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
